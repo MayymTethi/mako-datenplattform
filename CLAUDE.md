@@ -33,7 +33,7 @@ Außerdem:
 ## Über mich
 
 PL/SQL-Entwickler (Oracle) in der Energiewirtschaft, Schwerpunkt GPKE; die Fachdomäne kenne ich gut.
-Python auf mittlerem Niveau, Erfahrung mit C#. Sprache: Deutsch, Fachbegriffe gern auf Englisch.
+Python auf mittlerem Niveau. Sprache: Deutsch, Fachbegriffe gern auf Englisch.
 Umgebung: Windows mit PowerShell, Python 3.13 in einer venv.
 
 ## Projektziel
