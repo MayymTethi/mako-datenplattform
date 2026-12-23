@@ -1,4 +1,4 @@
-from modell import Marktlokation,Marktpartner, Marktpartner_Typ
+from modell import Marktlokation, Messlokation, Marktpartner, Zaehler
 
 
 #print(Marktlokation.calc_pruefziffer("1000000002"))
@@ -6,11 +6,11 @@ from modell import Marktlokation,Marktpartner, Marktpartner_Typ
 # malo = Marktlokation("51238696781","test")
 # print(malo)
 
-print(Marktpartner("1234567891021", "TestMP", "NB"))
-print(Marktpartner("1234567891021", "TestMP", Marktpartner_Typ.NB))
+#print(Messlokation("DE0001230126700000000000000000123","Testmelo","51238696781"))
 
-print(Marktpartner_Typ("MSB").value)
-#print(Marktpartner("1234567891021", "TestMP", "NBB"))
+#print(Marktpartner("1234567891021", "TestMP", "NB"))
+
+print(Zaehler("1234ABC8912345","Testzaehler","IMS","DE0001230126700000000000000000123"))
 
 # daten = malo.to_dict()
 
