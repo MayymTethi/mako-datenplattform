@@ -16,9 +16,9 @@ def calc_pruefziffer(ziffern):
     return pruefziffer
 
 class Marktlokation:
-    def __init__(self, malo_id):
+    def __init__(self, malo_id, name = None):
         self.malo_id = malo_id
-        self.name = None
+        self.name = name
 
     @property
     def malo_id(self):
@@ -32,6 +32,16 @@ class Marktlokation:
         if calc_pruefziffer(value[:10]) != int(value[10]):
            raise ValueError(f"Prüfziffer der malo_id ist falsch, korrekt wäre: {calc_pruefziffer(value[:10])}") 
 
-
         self._malo_id = value
 
+    def __repr__(self):
+            return f"Marktlokation({self.malo_id!r},{self.name!r})"
+
+    def to_dict(self):
+        return dict(malo_id = self.malo_id, name = self.name)
+
+    @classmethod
+    def from_dict(cls, data):
+        malo_id = data["malo_id"]
+        name    = data.get("name")
+        return cls(malo_id, name)
